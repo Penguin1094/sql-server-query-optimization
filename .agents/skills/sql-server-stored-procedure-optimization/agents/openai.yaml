@@ -1,0 +1,17 @@
+interface:
+  display_name: sql server stored procedure optimization
+  short_description: Audit and optimize Microsoft SQL Server stored procedures using
+    full actual execution plan XML. Enforce zero Rows Read versus Actual Rows mismatch,
+    prefer serial execution and existing indexes, preserve business semantics and
+    output contracts, and deliver measured, incremental full SQL revisions. Use for
+    SP tuning, Showplan XML review, residual predicates, logical reads, and regression
+    checks.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
