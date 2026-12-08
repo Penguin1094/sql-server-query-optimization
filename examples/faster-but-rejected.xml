@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic parser fixture. These counters were authored for the example. -->
+<ShowPlanXML xmlns="http://schemas.microsoft.com/sqlserver/2004/07/showplan">
+  <BatchSequence>
+    <Batch>
+      <Statements>
+        <StmtSimple StatementId="1" StatementText="SELECT Id FROM dbo.DemoHistory;">
+          <QueryPlan DegreeOfParallelism="1">
+            <QueryTimeStats CpuTime="20" ElapsedTime="20" />
+            <RelOp NodeId="0" LogicalOp="Clustered Index Scan" PhysicalOp="Clustered Index Scan" Parallel="false">
+              <RunTimeInformation>
+                <RunTimeCountersPerThread Thread="0" ActualExecutions="1" ActualRowsRead="1001" ActualRows="1000" ActualLogicalReads="100" ActualPhysicalReads="0" />
+              </RunTimeInformation>
+              <IndexScan>
+                <Object Database="[DemoDatabase]" Schema="[dbo]" Table="[DemoHistory]" Index="[PK_DemoHistory]" />
+              </IndexScan>
+            </RelOp>
+          </QueryPlan>
+        </StmtSimple>
+      </Statements>
+    </Batch>
+  </BatchSequence>
+</ShowPlanXML>
